@@ -1,0 +1,55 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cre8orClub Characters</title>
+<style>
+*{box-sizing:border-box}body{background:#101012;color:#faf9f5;margin:0 auto;font:16px/1.5 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;--lime:#c9fb32;--rule:1px solid #414143;word-break:keep-all}
+main{margin:auto;width:min(94vw,1650px);padding:2vh 0}#list{padding-top:1.6em}
+header,footer,.name,figcaption,nav{display:flex;align-items:center;justify-content:space-between}
+header{border-bottom:var(--rule);padding:.5em 0 1.1em}
+h1,h2{font:900 clamp(32px,4vw,72px)/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:-.065em;margin:0}
+h1 span,b{color:var(--lime)}.meta{text-align:right;font-size:14px}
+b,small{font:600 .85em/1.5 'SFMono-Regular',Consolas,monospace;letter-spacing:.03em}small{color:#aaaab1}
+.name{padding:1.3em 0 1em}h2{font-size:clamp(26px,2.7vw,48px);letter-spacing:-.045em}h2 b{font-size:.55em;vertical-align:.2em;margin-right:.55em}
+h2 em{font:600 .4em/1 'SFMono-Regular',Consolas,monospace;font-style:normal;color:#aaaab1;margin-left:.6em;vertical-align:.4em}
+i{display:inline-block;width:clamp(12px,1.1vw,20px);aspect-ratio:1;margin-left:5px;border-radius:100%;box-shadow:0 0 0 1px #ffffff22}
+button{color:inherit;background:transparent;padding:0;border:0;font:inherit;cursor:pointer;text-align:left}
+.image{width:100%;cursor:zoom-in;display:block}.image:hover,button:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+img{width:100%;display:block;height:auto;background:#18181b}
+p{font-size:clamp(14px,1.12vw,19px);letter-spacing:-.02em;margin:1em 0 1.3em;color:#e2e2e3}
+.scenes{display:grid;grid-template-columns:repeat(4,1fr);gap:2.2em 1.4%;margin-top:2.2em}.cast{display:grid;grid-template-columns:repeat(var(--n,3),1fr);gap:2em 2%;max-width:calc(var(--n,3) * 400px);margin:0 auto}
+figure{margin:0}figcaption{font-size:clamp(13px,1vw,18px);font-weight:600;margin-top:.75em}
+.cast figcaption{display:block}.cast figcaption span{display:block;font-weight:400;color:#bfbfc6;font-size:.9em}
+.cast figcaption i{margin:0 .45em 0 0;vertical-align:-.1em}
+section+section{border-top:var(--rule);margin-top:2em}
+footer{border-top:var(--rule);margin-top:1.4em;padding:1.35em 0;color:#bfbfc6;font-size:clamp(13px,1vw,16px);gap:1.3em}footer b{margin-right:1em}
+dialog{border:0;background:#101012;color:inherit;padding:0;width:min(96vw,150vh);max-width:96vw;max-height:97vh}dialog::backdrop{background:#040405f5}
+dialog img{max-height:85vh;width:100%;object-fit:contain;cursor:zoom-out;background:#101012}
+nav{height:60px;padding:0 10px 0 16px;gap:4px}nav strong{margin-right:auto;font-size:14px}nav button{width:44px;height:44px;font-size:24px;text-align:center}nav button:hover{color:var(--lime)}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:760px){.scenes small{display:none}main{width:91vw}.meta{font-size:11px}.meta b{font-size:9px}h1{font-size:clamp(23px,7vw,36px)}.cast{grid-template-columns:repeat(min(var(--n,3),3),1fr);gap:1.4em 3%}.scenes{grid-template-columns:1fr 1fr}nav{padding:0 4px 0 10px}nav strong{font-size:12px}nav button{width:36px}}
+</style>
+<main><header><h1>Cre<span>8</span>orClub</h1><div class="meta"><b>CHARACTER COLLECTION</b><br><span id="count"></span></div></header><article id="list"></article>
+<footer><div><b>NOTE</b>캐릭터 키는 서로 같은 비율로 맞춰 두었어요.</div></footer></main>
+<dialog aria-labelledby="caption"><img id="large" alt=""><nav><strong id="caption" aria-live="polite"></strong><button aria-label="이전 이미지" id="prev">←</button><button aria-label="다음 이미지" id="next">→</button><button aria-label="닫기" id="dismiss">×</button></nav></dialog>
+<script>window.CLUB={"series": [{"no": "", "name": "", "tag": "", "colors": [], "desc": "", "scenes": [], "characters": [{"name": "에잇", "tag": "EIGHT", "color": "#e23a2e", "look": "검정 후드 · 라임 8 자수", "img": "img/solo-01.jpg", "full": "full/solo-01.jpg"}, {"name": "비트", "tag": "BEAT", "color": "#2a2a2c", "look": "라임 비니 · 헤드폰 · 니트 양말", "img": "img/solo-02.jpg", "full": "full/solo-02.jpg"}, {"name": "셔터", "tag": "SHUTTER", "color": "#f39a55", "look": "라임 버킷햇 · 필름 카메라", "img": "img/solo-03.jpg", "full": "full/solo-03.jpg"}, {"name": "올나잇", "tag": "ALLNIGHT", "color": "#1f6f6b", "look": "라임 수면 안대 · 게임패드", "img": "img/solo-04.jpg", "full": "full/solo-04.jpg"}, {"name": "로그", "tag": "LOG", "color": "#c9b3e6", "look": "라임 코듀로이 멜빵 · 폰 짐벌", "img": "img/solo-05.jpg", "full": "full/solo-05.jpg"}]}]};</script>
+<script>
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const btn=(o,alt)=>`<button type="button" class="image" aria-label="${esc(alt)} 확대" data-full="${esc(o.full||o.img)}"><img loading="lazy" alt="${esc(alt)}" src="${esc(o.img)}"></button>`;
+let total=0,posters=0;
+document.querySelector('#list').innerHTML=CLUB.series.map(s=>{
+  total+=(s.characters||[]).length;posters+=(s.scenes||[]).length;
+  const label=s.name||'Cre8orClub';
+  const tag=s.tag?`<em>${esc(s.tag)}</em>`:'';
+  const head=s.name?`<div class="name"><h2>${s.no?`<b>${esc(s.no)}</b>`:''}${esc(s.name)}${tag}</h2><div aria-hidden="true">${(s.colors||[]).map(c=>`<i style="background:${esc(c)}"></i>`).join('')}</div></div>`:'';
+  const cast=(s.characters||[]).length?`<div class="cast" style="--n:${s.characters.length}">${s.characters.map(c=>`<figure>${btn(c,`${label} · ${c.name}`)}<figcaption><i style="background:${esc(c.color)}"></i>${esc(c.name)}${c.tag?` <small>${esc(c.tag)}</small>`:''}${c.look?`<span>${esc(c.look)}</span>`:''}${c.trait?`<span>${esc(c.trait)}</span>`:''}</figcaption></figure>`).join('')}</div>`:'';
+  return `<section>${head}
+  ${s.members?btn(s.members,`${label} · ${s.members.alt||'멤버'}`):''}${s.desc?`<p>${esc(s.desc)}</p>`:''}
+  ${cast}${(s.scenes||[]).length?`<div class="scenes">${s.scenes.map(c=>`<figure>${btn(c,`${label} · ${c.title}`)}<figcaption>${esc(c.title)}<small>${esc(c.en||'')}</small></figcaption></figure>`).join('')}</div>`:''}</section>`}).join('');
+document.querySelector('#count').textContent=[total?`캐릭터 ${total}명`:'',posters?`포스터 ${posters}장`:''].filter(Boolean).join('  /  ');
+const cards=[...document.querySelectorAll('.image')],box=document.querySelector('dialog'),big=document.querySelector('#large'),caption=document.querySelector('#caption');
+let at=0;
+function show(i){at=(i+cards.length)%cards.length;const c=cards[at],img=c.firstElementChild;big.src=c.dataset.full;big.alt=img.alt;caption.textContent=img.alt;if(!box.open)box.showModal()}
+cards.forEach((c,i)=>c.onclick=()=>show(i));
+document.querySelector('#next').onclick=()=>show(at+1);document.querySelector('#prev').onclick=()=>show(at-1);
+document.querySelector('#dismiss').onclick=()=>box.close();
+box.onclick=e=>{if(e.target===big||e.target===box)box.close()};
+box.onkeydown=e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)};
+</script></html>
